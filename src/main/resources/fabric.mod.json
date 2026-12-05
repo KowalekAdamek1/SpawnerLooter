@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "spawnerlooter",
+	"version": "${version}",
+	"name": "Spawner Looter",
+	"description": "Automatyczne wyszukiwanie dungeonów, niszczenie spawnerów i filtrowany loot (nametagi, gunpowder, rotten flesh itd.) z GUI whitelisty.",
+	"authors": ["you"],
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/spawnerlooter/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.user.spawnerlooter.SpawnerLooterClient"
+		]
+	},
+	"mixins": [],
+	"depends": {
+		"fabricloader": ">=0.16.9",
+		"fabric-api": "*",
+		"minecraft": "~1.21.4"
+	}
+}
